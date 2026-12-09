@@ -2,10 +2,34 @@
  "weekStart": "2026-12-09",
  "shifts": [
   {
-   "name": "Joshua",
+   "name": "Briana",
    "day": "2026-12-09",
-   "start": 420,
-   "end": 480
+   "start": 900,
+   "end": 1320
+  },
+  {
+   "name": "Briana",
+   "day": "2026-12-11",
+   "start": 660,
+   "end": 1140
+  },
+  {
+   "name": "Briana",
+   "day": "2026-12-12",
+   "start": 1140,
+   "end": 1620
+  },
+  {
+   "name": "Briana",
+   "day": "2026-12-13",
+   "start": 1080,
+   "end": 1560
+  },
+  {
+   "name": "Briana",
+   "day": "2026-12-14",
+   "start": 1080,
+   "end": 1560
   },
   {
    "name": "Joshua",
@@ -36,6 +60,342 @@
    "day": "2026-12-15",
    "start": 480,
    "end": 1020
+  },
+  {
+   "name": "Lauralyn",
+   "day": "2026-12-09",
+   "start": 960,
+   "end": 1560
+  },
+  {
+   "name": "Lauralyn",
+   "day": "2026-12-10",
+   "start": 1020,
+   "end": 1620
+  },
+  {
+   "name": "Lauralyn",
+   "day": "2026-12-11",
+   "start": 1020,
+   "end": 1620
+  },
+  {
+   "name": "Lauralyn",
+   "day": "2026-12-12",
+   "start": 1080,
+   "end": 1500
+  },
+  {
+   "name": "Lauralyn",
+   "day": "2026-12-13",
+   "start": 900,
+   "end": 1320
+  },
+  {
+   "name": "Bummi",
+   "day": "2026-12-09",
+   "start": 600,
+   "end": 1020
+  },
+  {
+   "name": "Bummi",
+   "day": "2026-12-10",
+   "start": 600,
+   "end": 1020
+  },
+  {
+   "name": "Bummi",
+   "day": "2026-12-13",
+   "start": 480,
+   "end": 960
+  },
+  {
+   "name": "Bummi",
+   "day": "2026-12-14",
+   "start": 480,
+   "end": 1020
+  },
+  {
+   "name": "Bummi",
+   "day": "2026-12-15",
+   "start": 1140,
+   "end": 1560
+  },
+  {
+   "name": "Sharon",
+   "day": "2026-12-09",
+   "start": 480,
+   "end": 1080
+  },
+  {
+   "name": "Sharon",
+   "day": "2026-12-10",
+   "start": 480,
+   "end": 1080
+  },
+  {
+   "name": "Sharon",
+   "day": "2026-12-11",
+   "start": 480,
+   "end": 1080
+  },
+  {
+   "name": "Sharon",
+   "day": "2026-12-12",
+   "start": 480,
+   "end": 1080
+  },
+  {
+   "name": "Sharon",
+   "day": "2026-12-15",
+   "start": 480,
+   "end": 1080
+  },
+  {
+   "name": "William",
+   "day": "2026-12-09",
+   "start": 1200,
+   "end": 1560
+  },
+  {
+   "name": "William",
+   "day": "2026-12-10",
+   "start": 780,
+   "end": 1200
+  },
+  {
+   "name": "William",
+   "day": "2026-12-11",
+   "start": 1320,
+   "end": 1620
+  },
+  {
+   "name": "William",
+   "day": "2026-12-12",
+   "start": 1320,
+   "end": 1620
+  },
+  {
+   "name": "William",
+   "day": "2026-12-14",
+   "start": 1200,
+   "end": 1560
+  },
+  {
+   "name": "William",
+   "day": "2026-12-15",
+   "start": 1200,
+   "end": 1560
+  },
+  {
+   "name": "Angel",
+   "day": "2026-12-11",
+   "start": 960,
+   "end": 1380
+  },
+  {
+   "name": "Angel",
+   "day": "2026-12-12",
+   "start": 1080,
+   "end": 1380
+  },
+  {
+   "name": "Angel",
+   "day": "2026-12-14",
+   "start": 990,
+   "end": 1260
+  },
+  {
+   "name": "Angel",
+   "day": "2026-12-15",
+   "start": 1020,
+   "end": 1380
+  },
+  {
+   "name": "Arissa",
+   "day": "2026-12-09",
+   "start": 900,
+   "end": 1380
+  },
+  {
+   "name": "Arissa",
+   "day": "2026-12-10",
+   "start": 900,
+   "end": 1380
+  },
+  {
+   "name": "Arissa",
+   "day": "2026-12-11",
+   "start": 960,
+   "end": 1440
+  },
+  {
+   "name": "Arissa",
+   "day": "2026-12-13",
+   "start": 1020,
+   "end": 1440
+  },
+  {
+   "name": "Arissa",
+   "day": "2026-12-15",
+   "start": 960,
+   "end": 1380
+  },
+  {
+   "name": "Charlie",
+   "day": "2026-12-09",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Charlie",
+   "day": "2026-12-10",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Charlie",
+   "day": "2026-12-11",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Charlie",
+   "day": "2026-12-14",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Charlie",
+   "day": "2026-12-15",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Chelsey",
+   "day": "2026-12-09",
+   "start": 660,
+   "end": 900
+  },
+  {
+   "name": "Chelsey",
+   "day": "2026-12-10",
+   "start": 540,
+   "end": 840
+  },
+  {
+   "name": "Chelsey",
+   "day": "2026-12-11",
+   "start": 540,
+   "end": 900
+  },
+  {
+   "name": "Chelsey",
+   "day": "2026-12-13",
+   "start": 540,
+   "end": 840
+  },
+  {
+   "name": "Chelsey",
+   "day": "2026-12-14",
+   "start": 600,
+   "end": 1020
+  },
+  {
+   "name": "Gianna",
+   "day": "2026-12-09",
+   "start": 960,
+   "end": 1200
+  },
+  {
+   "name": "Gianna",
+   "day": "2026-12-12",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Gianna",
+   "day": "2026-12-13",
+   "start": 780,
+   "end": 1140
+  },
+  {
+   "name": "Gianna",
+   "day": "2026-12-14",
+   "start": 1020,
+   "end": 1380
+  },
+  {
+   "name": "Jensen",
+   "day": "2026-12-09",
+   "start": 540,
+   "end": 960
+  },
+  {
+   "name": "Jensen",
+   "day": "2026-12-10",
+   "start": 1080,
+   "end": 1500
+  },
+  {
+   "name": "Jensen",
+   "day": "2026-12-11",
+   "start": 900,
+   "end": 1320
+  },
+  {
+   "name": "Jensen",
+   "day": "2026-12-14",
+   "start": 1080,
+   "end": 1560
+  },
+  {
+   "name": "Jensen",
+   "day": "2026-12-15",
+   "start": 540,
+   "end": 960
+  },
+  {
+   "name": "Paris",
+   "day": "2026-12-10",
+   "start": 1080,
+   "end": 1320
+  },
+  {
+   "name": "Paris",
+   "day": "2026-12-11",
+   "start": 1140,
+   "end": 1380
+  },
+  {
+   "name": "Paris",
+   "day": "2026-12-13",
+   "start": 480,
+   "end": 780
+  },
+  {
+   "name": "Paris",
+   "day": "2026-12-15",
+   "start": 960,
+   "end": 1260
+  },
+  {
+   "name": "Xay",
+   "day": "2026-12-12",
+   "start": 660,
+   "end": 1020
+  },
+  {
+   "name": "Xay",
+   "day": "2026-12-13",
+   "start": 660,
+   "end": 1020
+  },
+  {
+   "name": "Xay",
+   "day": "2026-12-14",
+   "start": 960,
+   "end": 1320
   }
  ]
 }
